@@ -1,0 +1,2 @@
+# AI development workflow
+Research before implementation. Present findings, proposed design and acceptance criteria for user approval before gameplay changes. Keep MEMO.md current with dated decisions, completed work, tests and blockers. Do not mark untested features complete. Use Roblox Luau, validate multiplayer actions server-side, and consider mobile performance. Keep proposed mechanics distinct from approved requirements. Do not copy third-party assets.
